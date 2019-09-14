@@ -18,5 +18,8 @@ Voy a empezar a separarlo en bloques de icestudio para eliminar las dependencias
 * RISCV-03.ice: Division de demo.v en dos bloques verilog. En uno de ellos se instancia el fichero picosoc.v
 
 Siguiente hito: incluir el fichero picosoc.v en el bloque verilog
+OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. El picosoc.v ya no es necesario
+
+* RISCV-04.ice: Fichero picosoc.v incluido en bloque verilog de icestudio. Ya no se necesita el fichero picosoc.v
 
 
