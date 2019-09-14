@@ -17,3 +17,6 @@ Voy a empezar a separarlo en bloques de icestudio para eliminar las dependencias
 * RISCV-02.ice: Fichero demo.v eliminado. En vez de instanciar la entidad demo, se ha incluido su código verilog en un bloque: OK!
 * RISCV-03.ice: Division de demo.v en dos bloques verilog. En uno de ellos se instancia el fichero picosoc.v
 
+Siguiente hito: incluir el fichero picosoc.v en el bloque verilog
+
+
