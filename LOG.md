@@ -12,3 +12,6 @@ Los binarios que genera el rars se pueden grabar directamente en la flash y func
 La síntesis del riscv tarda 3:37 (213.83 seconds)
 
 Voy a empezar a separarlo en bloques de icestudio para eliminar las dependencias externas de ficheros verilog
+
+* RISCV-01.ice: Los nombres de los puertos del bloque icestudio son iguales que los de la entidad demo. Ha tardado 5:10 en Sintetizar
+
