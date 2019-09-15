@@ -24,7 +24,7 @@ OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. 
 * RISCV-05.ice: Entidad picosoc_mem en un nuevo bloque verilog de icestudio. El tiempo de síntesis ha aumentado: 9minutos. OK!
 * RISCV-06.ice: La entidad picosoc_mem no se instancia, sino que se incluye directamente en el bloque icestudio. Se ha quitado el verilog del fichero temporal regs.v. OK!
 * RISCV-07.ice: Entidad simpleuart en un bloque verilog separado (instanciada). OK!
-
+* RISCV-08.ice: simpleuart integrada en un bloque verilog. No se necesita el fichero simpleuart.v más (PROBANDO...)
  
 
 
