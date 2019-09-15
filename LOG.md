@@ -37,5 +37,5 @@ OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. 
 * RISCV-15.ice: Entidad picosoc-regs instanciada en un nuevo bloque verilog. ok!
 * RISCV-16.ice: Entidad picosoc-regs dentro de bloque verilog. Modulo eliminado de regs.v. ¡Sólo quedan 3 módulos! EN PRUEBAS...
 * RISCV-17.ice: Entidades de div y mul instanciadas en dos bloques verilog. OK!
-
+* RISCV-18.ice: Resultado final!!! Sin dependencias de ficheros verilog!!!! :-)
 
