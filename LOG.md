@@ -30,4 +30,5 @@ OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. 
 
 ## Sábado, 15-sep-2019
 
-* RISCV-11.ice: spimemio_xfer instanciado en un nuevo bloque código de icestudio. EN PRUEBAS...
+* RISCV-11.ice: spimemio_xfer instanciado en un nuevo bloque código de icestudio. OK!
+* RISCV-12.ice: entidad spimemio_xfer incorporada dentro del bloque. Se elimina la dependencia del fichero spimemio_xfer.v. EN PRUEBAS...
