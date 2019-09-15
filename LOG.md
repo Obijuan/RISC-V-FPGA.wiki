@@ -33,3 +33,6 @@ OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. 
 * RISCV-11.ice: spimemio_xfer instanciado en un nuevo bloque código de icestudio. OK!
 * RISCV-12.ice: entidad spimemio_xfer incorporada dentro del bloque. Se elimina la dependencia del fichero spimemio_xfer.v. OK!!!
 * RISCV-13.ice: Entidad picorv32 instanciado en un nuevo bloque de icestudio. OK!
+* RISCV-14.ice: Entidad picorv32 dentro de un bloque verilog. Eliminada la dependecia con el fichero picorv32. Los módulos que quedan de dependencias están en el fichero regs.v. Es el único fichero de dependencias que queda
+
+
