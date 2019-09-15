@@ -28,7 +28,8 @@ OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. 
 * RISCV-09.ice: spimemio instanciado en un nuevo bloque código de icestudio. OK!
 * RISCV-10.ice: spimemio integrado en su bloque verilog. Ya no se necesita el fichero spimemio.v, pero se ha tenido que llevar la entidad spimemio_xfer al fichero spimemio_xfer.v, por lo que la dependencia de ficheros sigue siendo 3: OK!!
 
-## Sábado, 15-sep-2019
+## Domingo, 15-sep-2019
 
 * RISCV-11.ice: spimemio_xfer instanciado en un nuevo bloque código de icestudio. OK!
 * RISCV-12.ice: entidad spimemio_xfer incorporada dentro del bloque. Se elimina la dependencia del fichero spimemio_xfer.v. OK!!!
+* RISCV-13.ice: Entidad picorv32 instanciado en un nuevo bloque de icestudio. OK!
