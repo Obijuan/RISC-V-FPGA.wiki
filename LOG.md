@@ -25,6 +25,6 @@ OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. 
 * RISCV-06.ice: La entidad picosoc_mem no se instancia, sino que se incluye directamente en el bloque icestudio. Se ha quitado el verilog del fichero temporal regs.v. OK!
 * RISCV-07.ice: Entidad simpleuart en un bloque verilog separado (instanciada). OK!
 * RISCV-08.ice: simpleuart integrada en un bloque verilog. No se necesita el fichero simpleuart.v más. OK! En esta versión también se ha eliminado la dependencia del fichero spiflash.v, que no se usaba. Solo quedan dependencia con 3 ficheros: regs.v, spimemio.v y picorv32.v. OK!
- 
+* RISCV-09.ice: spimemio instanciado en un nuevo bloque código de icestudio. OK!
 
 
