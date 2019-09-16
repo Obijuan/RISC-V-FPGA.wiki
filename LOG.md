@@ -42,3 +42,13 @@ OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. 
 ## Lunes, 16
 
 Primera agrupación en bloques. Se ha creado un primer bloque RV32imc con el risc-v-32 bits aritmética entera, unidades de multiplicación y división y soporte de instrucciones comprimidas. ¡¡FUNCIONA!!  :-)
+
+* Tiempo de síntesis: 14 minutos
+* Recursos:
+  * FF: 1488 / 7680
+  * LUTs: 5620 / 7680
+  * PLBs: 879/960
+  * PIOs: 18/107
+  * BRAMs: 6/32
+
+
