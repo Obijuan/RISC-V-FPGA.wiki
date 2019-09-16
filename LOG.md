@@ -72,3 +72,6 @@ Le he quitado la unidad de multiplicación y división, a ver si funciona bien..
 
 Las señales de acceso a la memoria flash se llevan por los bloques in/out, en vez de usando código verilog. Se reduce el tamaño del bloque con demo.v y la cantidad de etiquetas totales
 
+Ya tengo la memoria flash spi en un bloque separado!! :-)
+
+
