@@ -51,4 +51,4 @@ Primera agrupación en bloques. Se ha creado un primer bloque RV32imc con el ris
   * PIOs: 18/107
   * BRAMs: 6/32
 
-
+He copiado el RV a otro bloque para probar a cambiar los parámetros. Se ha deshabilitado el juego de instrucciones comprimidas, a ver qué pasa
