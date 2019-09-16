@@ -70,3 +70,5 @@ Le he quitado la unidad de multiplicación y división, a ver si funciona bien..
   * PLBs: 672/960
   * BRAM: 6/32
 
+Las señales de acceso a la memoria flash se llevan por los bloques in/out, en vez de usando código verilog. Se reduce el tamaño del bloque con demo.v y la cantidad de etiquetas totales
+
