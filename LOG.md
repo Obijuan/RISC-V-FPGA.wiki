@@ -52,3 +52,12 @@ Primera agrupación en bloques. Se ha creado un primer bloque RV32imc con el ris
   * BRAMs: 6/32
 
 He copiado el RV a otro bloque para probar a cambiar los parámetros. Se ha deshabilitado el juego de instrucciones comprimidas, a ver qué pasa
+ 
+* Tiempo síntesis: 8min y 32 seg
+  * FF: 1466/7680
+  * LUTs: 5297/7680
+  * PLBs: 847/960
+  * PIOs: 18/107
+  * BRAMs: 6/32
+
+
