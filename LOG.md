@@ -39,3 +39,6 @@ OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. 
 * RISCV-17.ice: Entidades de div y mul instanciadas en dos bloques verilog. OK!
 * RISCV-18.ice: Resultado final!!! Sin dependencias de ficheros verilog!!!! :-)
 
+## Lunes, 16
+
+Primera agrupación en bloques. Se ha creado un primer bloque RV32imc con el risc-v-32 bits aritmética entera, unidades de multiplicación y división y soporte de instrucciones comprimidas. ¡¡FUNCIONA!!  :-)
