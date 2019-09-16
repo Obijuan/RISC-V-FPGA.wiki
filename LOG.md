@@ -60,4 +60,5 @@ He copiado el RV a otro bloque para probar a cambiar los parámetros. Se ha desh
   * PIOs: 18/107
   * BRAMs: 6/32
 
+Le he quitado la unidad de multiplicación y división, a ver si funciona bien...
 
