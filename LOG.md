@@ -78,4 +78,6 @@ Ya tengo la memoria flash spi en un bloque separado!! :-)
 
 El fichero demo.ice se había corrompido, pero charli ya ha encontrado el bug. He vuelto a una versión anterior estable... ¡Seguimos adelante! El tiempo de síntesis es de unos 6 minutos. Las pruebas las voy a hacer en el fichero soc-test-01.ice. Y antes de sobre-escribir demo.ice me tengo que asegurar que funciona y que no hay nada corrupto 
 
+Mierda... los problemas vuelven! Me ha vuelto a petar!!!!!! He partido de demo.ice, que en principio no está corrupto. Lo he guardado como soc-test-01.ice y he hecho unos ligeros cambios. Pero ahora al guardar como peta...
+
 
