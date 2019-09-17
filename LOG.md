@@ -39,7 +39,7 @@ OK listo. Pero había módulos dentro, que me los he llevado al fichero regs.v. 
 * RISCV-17.ice: Entidades de div y mul instanciadas en dos bloques verilog. OK!
 * RISCV-18.ice: Resultado final!!! Sin dependencias de ficheros verilog!!!! :-)
 
-## Lunes, 16
+## Lunes, 16 de septiembre-2019
 
 Primera agrupación en bloques. Se ha creado un primer bloque RV32imc con el risc-v-32 bits aritmética entera, unidades de multiplicación y división y soporte de instrucciones comprimidas. ¡¡FUNCIONA!!  :-)
 
@@ -73,5 +73,9 @@ Le he quitado la unidad de multiplicación y división, a ver si funciona bien..
 Las señales de acceso a la memoria flash se llevan por los bloques in/out, en vez de usando código verilog. Se reduce el tamaño del bloque con demo.v y la cantidad de etiquetas totales
 
 Ya tengo la memoria flash spi en un bloque separado!! :-)
+
+# Martes, 17 de septiembre de 2019
+
+El fichero demo.ice se había corrompido, pero charli ya ha encontrado el bug. He vuelto a una versión anterior estable... ¡Seguimos adelante! El tiempo de síntesis es de unos 6 minutos
 
 
