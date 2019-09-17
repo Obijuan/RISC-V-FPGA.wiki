@@ -80,4 +80,5 @@ El fichero demo.ice se había corrompido, pero charli ya ha encontrado el bug. H
 
 Mierda... los problemas vuelven! Me ha vuelto a petar!!!!!! He partido de demo.ice, que en principio no está corrupto. Lo he guardado como soc-test-01.ice y he hecho unos ligeros cambios. Pero ahora al guardar como peta...
 
+Al enviarle los ficheros a Charli he visto que demo.ice ocupa 480Kb, mientras que soc-test-01.ice ocupa 1.7MB!!!
 
