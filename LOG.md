@@ -86,3 +86,5 @@ Al enviarle los ficheros a Charli he visto que demo.ice ocupa 480Kb, mientras qu
 
 Charli a preparado una nueva actualización.  ¡¡¡Siiiii!!! Ahora ya he podido "guardar como" el fichero soc-test-01 y el tamaño vuelve a ser de 480KB!
 
+* soc-test-01.ice: Eliminados los cables de IRQ. OK!
+* soc-test-02.ice: Eliminada señal iomem_wdata (mem_wdata) y la escritura enn los leds es de solo 8 bits: EN PRUEBAS
