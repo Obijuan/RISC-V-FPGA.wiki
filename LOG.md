@@ -74,11 +74,15 @@ Las señales de acceso a la memoria flash se llevan por los bloques in/out, en v
 
 Ya tengo la memoria flash spi en un bloque separado!! :-)
 
-# Martes, 17 de septiembre de 2019
+## Martes, 17 de septiembre de 2019
 
 El fichero demo.ice se había corrompido, pero charli ya ha encontrado el bug. He vuelto a una versión anterior estable... ¡Seguimos adelante! El tiempo de síntesis es de unos 6 minutos. Las pruebas las voy a hacer en el fichero soc-test-01.ice. Y antes de sobre-escribir demo.ice me tengo que asegurar que funciona y que no hay nada corrupto 
 
 Mierda... los problemas vuelven! Me ha vuelto a petar!!!!!! He partido de demo.ice, que en principio no está corrupto. Lo he guardado como soc-test-01.ice y he hecho unos ligeros cambios. Pero ahora al guardar como peta...
 
 Al enviarle los ficheros a Charli he visto que demo.ice ocupa 480Kb, mientras que soc-test-01.ice ocupa 1.7MB!!!
+
+## Miércoles, 18 de septiembre de 2019
+
+Charli a preparado una nueva actualización.  ¡¡¡Siiiii!!! Ahora ya he podido "guardar como" el fichero soc-test-01 y el tamaño vuelve a ser de 480KB!
 
