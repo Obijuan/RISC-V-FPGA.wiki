@@ -89,4 +89,10 @@ Charli a preparado una nueva actualización.  ¡¡¡Siiiii!!! Ahora ya he podido
 * soc-test-01.ice: Eliminados los cables de IRQ. OK!
 * soc-test-02.ice: Eliminada señal iomem_wdata (mem_wdata) y la escritura enn los leds es de solo 8 bits: OK!
 * soc-test-03.ice: Eliminadas señales iomem_wrstr, iomem_addr: OK!
-* soc-test-04.ice: 
+
+
+## Jueves, 19 de Septiembre de 2019
+
+Ya voy por el soc-test-17.ice: Toda la parte del multiplexor de acceso al bus de entrada del RISC-V ya está implementado como bloques
+
+
