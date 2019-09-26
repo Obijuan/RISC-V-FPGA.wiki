@@ -95,4 +95,8 @@ Charli a preparado una nueva actualización.  ¡¡¡Siiiii!!! Ahora ya he podido
 
 Ya voy por el soc-test-17.ice: Toda la parte del multiplexor de acceso al bus de entrada del RISC-V ya está implementado como bloques
 
+# Jueves, 26 de Septiembre de 2019
 
+Vamos por el soc-test-41.ice. He conseguido quitar el divisor de la uart, para fijarlo a 115200 baudios. Toavía con la uart de clifford. Más adelante mapearé la de la colección Jedi
+
+ 
