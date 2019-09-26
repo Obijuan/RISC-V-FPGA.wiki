@@ -99,4 +99,7 @@ Ya voy por el soc-test-17.ice: Toda la parte del multiplexor de acceso al bus de
 
 Vamos por el soc-test-41.ice. He conseguido quitar el divisor de la uart, para fijarlo a 115200 baudios. Toavía con la uart de clifford. Más adelante mapearé la de la colección Jedi
 
+soc-test-43.ice: Bus de datos de entrada simplificado: Ahora se usa un multiplexor 4-1 y un codificador de 4-2
+
+
  
